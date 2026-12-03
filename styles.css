@@ -1,0 +1,115 @@
+.home-title {
+   padding:15px;
+   font-family:"Arial";
+   font-size: 2rem;
+   color:white;
+   background-color:navy;
+   display: flex;
+   align-items: center;
+   gap: 12px;
+}
+.logo {
+   height: 40px;
+   width: auto;
+}
+.image{
+   width: 250px;
+}
+.section-heading {
+   padding:5px;
+   font-family:"Times New Roman", serif;
+   font-size: 1.5rem;
+   font-weight: bold;
+   color:black;
+}
+nav a{
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   min-height: 46px;
+   min-width: 46px;
+   padding: 0 16px;
+}
+.back-link{
+   display: inline-flex;
+   align-items: center;
+   min-height: 46px;
+   padding: 0 16px;
+}
+p{
+   padding:5px;
+   font-family:"Times New Roman", serif;
+   font-size: 1rem;
+   line-height: 1.5;
+   color:black;
+}
+table {
+   width: 100%;
+   border-collapse: collapse;
+   margin-top: 15px;
+   margin-bottom: 20px;
+}
+th, td {
+   border: 1px solid #ccc;
+   padding: 10px;
+   text-align: left;
+}
+th {
+   background-color: lightgrey;
+   color: black;
+}
+form {
+   max-width: 350px;
+   margin: 20px auto;
+   padding: 20px;
+   background-color: lightgrey;
+   border: 1px solid #ccc;
+   border-radius: 5px;
+}
+form p {
+   display: flex;
+   align-items: center;
+   margin-bottom: 10px;
+   font-size: 15px;
+}
+input[type="checkbox"]{
+   width: 16px;
+   height: 16px;
+   cursor: pointer;
+}
+button[type="submit"]{
+   padding: 10px 20px;
+   background-color: navy;
+   color: white;
+   border: none;
+   border-radius: 4px;
+   font-size: 15px;
+   font-family: 'Times New Roman', Times, serif;
+   cursor: pointer;
+}
+.thank-you{
+   margin-bottom: 16px;
+   font-size: 16px;
+}
+footer{
+   padding:5px;
+   font-family:"Arial";
+   font-size:12px;
+   color:black;
+   background-color:goldenrod;
+}
+
+@media screen and (min-width: 800px) {
+   nav ul {
+      display: flex;
+      flex-direction: row;
+      gap: 2em;
+      list-style: none;
+      padding: 0;
+   }
+   .image{
+      float: right;
+      margin-left: 1em;
+      max-width: 25vw;
+   }
+}
