@@ -58,8 +58,8 @@
             </tr>
         </tbody>
     </table>
-    <p><strong>compeition(s) interest you?</strong></p>
-    <form action="thanks.html">
+    <p class="competition-options"><strong>Which compeition(s) interests you the most?</strong></p>
+    <form action="thanks.html" id="jigForm">
         <p>
             <label for="winter-carnival">Winter Carnival:</label>
             <input type="checkbox" name="competition" value ="Winter Carnival" id="winter-carnival">
@@ -78,6 +78,18 @@
         </p>
         <button type="submit">Submit</button>
     </form>
+    <script>
+        const form = document.getElementById("jigForm");
+
+        form.addEventListener("submit", function(event) {
+            const checkboxes = document.querySelectorAll('input[name="competition"]:checked');
+
+            if (checkboxes.length === 0) {
+                event.preventDefault();
+                alert("Please select the competition(s) that interest you the most.");
+            }
+        });
+    </script>
     <footer>
         <p>Learn more at <a href="https://usajigsaw.org" target="_blank">USA Jigsaw Association</a></p>
         <p>&copy; 2026 Speed Puzzling. All rights reserved.</p>
