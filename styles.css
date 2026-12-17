@@ -70,13 +70,13 @@ form {
    margin: 20px auto;
    padding: 20px;
    background-color: navy;
-   color: white;
    border: 1px solid #ccc;
    border-radius: 5px;
 }
 form p {
    display: flex;
    align-items: center;
+   color: white;
    margin-bottom: 10px;
    font-size: 15px;
 }
