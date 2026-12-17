@@ -70,8 +70,12 @@ form {
    margin: 20px auto;
    padding: 20px;
    background-color: navy;
+   color: white;
    border: 1px solid #ccc;
    border-radius: 5px;
+}
+form label {
+   color: white;
 }
 form p {
    display: flex;
